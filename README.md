@@ -1,1 +1,1 @@
-# infocity
+# InfoCity
